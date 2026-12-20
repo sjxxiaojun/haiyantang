@@ -219,7 +219,7 @@ V lightAt(int x,int y){
     }else{
        float lamp=smooth(.072f,.36f,c.x-c.z);
        V glint=film(reflected*V(.055f,.104f,.218f));
-       c=mix(c,glint,.356f*(1-lamp)); 
+       c=mix(c,glint,.356f*(1-lamp));
     }
  }
  if(macro&&(id==22||id==23||id==24)){

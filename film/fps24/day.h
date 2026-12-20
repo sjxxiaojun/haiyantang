@@ -245,7 +245,7 @@ Sample sampleRay(Cam&cam,float u,float v,U seed){
     c+=V(1.f,.73f,.48f)*(.073f*expf(-z*42.f)+.223f*expf(-z*390.f))*smooth(334,308,frameNo);
  }
  if(code==16){float a=smooth(638,771,frameNo)*smooth(872,782,frameNo);c*=1.f+.43f*a;}
- 
+
  float vig=1.f-.64f*sq(u-.5f)-.958f*sq(v-.25f);
  return {film(c*vig),z};
 }
